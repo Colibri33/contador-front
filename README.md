@@ -1,16 +1,29 @@
-# React + Vite
+# Comparador de precios
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+¿Dónde sale más barato? MarkComp busca un producto en Jumbo, Éxito y Carulla al mismo tiempo y ordena los resultados por precio.
 
-Currently, two official plugins are available:
+[Ver demo](https://contador-front.onrender.com) (la primera búsqueda puede tardar cerca de un minuto mientras el servidor despierta)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![Resultados de buscar pan, con el mejor precio destacado](docs/vista.jpg)
 
-## React Compiler
+## Qué hace
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Destaca el producto más barato entre todas las tiendas.
+- Busca por tamaño exacto en mililitros, para comparar productos iguales.
+- Filtra por rango de precio y unidad de medida.
+- Enlaza a la página del producto en cada tienda.
 
-## Expanding the ESLint configuration
+La consulta a las tiendas la hace la API, que está en [contador-back](https://github.com/Colibri33/contador-back).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tecnologías
+
+React 19, Vite y CSS.
+
+## Ejecutarlo
+
+```bash
+npm install
+npm run dev
+```
+
+Por defecto usa la API publicada. Para usar una local, cambia `BACKEND_URL` en `src/App.jsx`.
